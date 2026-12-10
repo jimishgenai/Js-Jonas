@@ -26,3 +26,10 @@
 8. **Section 10: Functions**
 9. **Section 11: Arrays**
 10. **Section 12: Number, Dates, Timers**
+11. **Section 13: Advanced DOM**
+12. **Section 14: Object-Oriented JS**
+13. **Section 15: Mapty Project**
+14. **Section 16: Asynchronous JS**
+15. **Section 17: Modern JS Applications**
+16. **Section 18: Forkify Project**
+17. **Section 19: Deployment and GIT**
