@@ -14,7 +14,7 @@
     9. switch
     10. Type Conversion
     11. Truthy/Falsy
-    12. <u>Practice</u>
+    12. **Practice**    
         1. Grade Calculator
         2. Voting Eligibility
         3. EMI Calculator
