@@ -14,7 +14,7 @@
     - switch
     - Type Conversion
     - Truthy/Falsy
-    1.1. **Practice**
+    ***Practice***
     - Grade Calculator
     - Voting Eligibility
     - EMI Calculator
