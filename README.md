@@ -3,21 +3,21 @@
 
 ## AGENDA: 20 Sections (60 hours)
 1. **Section 02: Fundamentals: Part 1**
-    - Variables
-    - Data Types
-    - let
-    - const
-    - var
-    - Operators
-    - Template Literals
-    - if else
-    - switch
-    - Type Conversion
-    - Truthy/Falsy
-    - **Practice**
-    - Grade Calculator
-    - Voting Eligibility
-    - EMI Calculator
+    1. Variables
+    2. Data Types
+    3. let
+    4. const
+    5. var
+    6. Operators
+    7. Template Literals
+    8. if else
+    9. switch
+    10. Type Conversion
+    11. Truthy/Falsy
+    12. **Practice**
+        1. Grade Calculator
+        2. Voting Eligibility
+        3. EMI Calculator
 2. **Section 03: Fundamentals: Part 2**
 4. **Section 05: Developer Skills**
 5. **Section 07: DOM Manipulation**
