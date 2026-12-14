@@ -28,3 +28,5 @@
 7. **BigInt (ES2020):**
     1. An **Larger Integer** than the **Number type can Hold** [Not much usefull] 
     2. **Example:** let myNumber = 9007199254740991;
+---
+- **Javascript has Dynamic Typing: **We do **not* have to manually define the data type of the value stored in a variable. Instead, data types are determined **automatically**.
