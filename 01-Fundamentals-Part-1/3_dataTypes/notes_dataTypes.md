@@ -19,3 +19,7 @@
 4. **Undefined:**  
     1. Value taken from Variable which not yet defined ('empty value')
     2. **Example: let children;**
+5. **Null:**  
+    1. Its also means and Similar to 'empty value'
+    2. **Example: let myJob = null;**
+6. **Null:**  
