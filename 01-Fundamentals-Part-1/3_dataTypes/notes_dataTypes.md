@@ -15,7 +15,7 @@
         1. True
         2. False
     4. **Example:** lets fullAge = true;
-- **-------------------------------------------------**
+---
 4. **Undefined:**  
     1. Value taken from Variable which not yet defined ('empty value')
     2. **Example: let children;**
