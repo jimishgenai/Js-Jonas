@@ -9,6 +9,7 @@
         3. Always pu them in quotes ..."" or '', else javascript getting confused by variable name
     3. **Boolean:**
         1. Its logical datatype
-        2. its only 2 types: 
+        2. Its only 2 types: 
             1. True
             2. False
+        3. **Example**: lets fullAge = true;
