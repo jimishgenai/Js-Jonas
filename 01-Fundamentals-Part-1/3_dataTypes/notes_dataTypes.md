@@ -4,13 +4,18 @@
     1. Floating Point Numbers: Used for decimals & integers 
         - let age = 23; //o/p 23...not 23.00
         - all numbers are printed as only number not floating type 
+    2. **Example: lets age = 23;**
 2. **String:**
-        1. Squence of characters ...used for text or print word
-        2. let firstName = 'Jimish';
-        3. Always pu them in quotes ..."" or '', else javascript getting confused by variable name
+    1. Squence of characters ...used for text or print word
+    2. Always pu them in quotes ..."" or '', else javascript getting confused by variable name
+    3. **Example: let firstName = 'Jimish';**
 3. **Boolean:**
-        1. Its logical datatype
-        2. Its only 2 types: its takes decisions with code
-            1. True
-            2.  False
-        3. **Example**: lets fullAge = true;
+    1. Its logical datatype
+    2. Its only 2 types: its takes decisions with code
+        1. True
+        2. False
+    4. **Example: lets fullAge = true;**
+**-------------------------------------------------**
+4. **Undefined:**  
+    1. Value taken from Variable which not yet defined ('empty value')
+    2. **Example: let children;**
