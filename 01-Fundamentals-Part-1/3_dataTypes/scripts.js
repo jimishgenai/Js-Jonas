@@ -1,10 +1,10 @@
-// datatypes
-// Numbers
+// JavaScript datatypes
+// datatype: Numbers
 let piValue = 3.1415;
 console.log("Datatype Numbers: " + piValue);
 console.log("Datatype Numbers typeOf: " + typeof piValue);
 
-// String
+// datatype: String
 let myFirstJob = 'Coder';
 console.log("Datatype Strings: " + myFirstJob);
 console.log("Datatype Strings typeOf: " + typeof myFirstJob);
@@ -28,9 +28,14 @@ javaScriptIsFun = 'Yes!';
 console.log("Dynamic Value of javaScriptIsFun is: " + javaScriptIsFun);
 console.log("Dynamic Value typeOf javaScriptIsFun is: " + typeof javaScriptIsFun);
 
-// undefined
+// datatype: undefined
 let year;
 console.log("Datatype 'empty' variable of year: " + year);
 console.log("Datatype 'empty' variable of year typeOf: " + typeof year);
+// reassign
+year = 1991;
+console.log("New Assigned value of Year: " + year);
+console.log("New Assigned value 'typeof' Year: " + typeof year);
 
-
+// datatype: null
+console.log("'null' Datatype Typeoff is: " + typeof null);
