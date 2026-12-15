@@ -29,5 +29,6 @@
     1. An **Larger Integer** than the **Number type can Hold** [Not much usefull] 
     2. **Example:** let myNumber = 9007199254740991;
 ---
+##Notes:
 - **Javascript has Dynamic Typing Feature: **We do not** have to manually define the data type of the value stored in a variable**. Instead, **data types are determined automatically**.
 - Variable simply store value that has type, not the variable
