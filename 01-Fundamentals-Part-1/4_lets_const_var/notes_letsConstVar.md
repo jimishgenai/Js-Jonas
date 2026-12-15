@@ -1,10 +1,11 @@
 # Notes: Lets, Cost, Var in Js
 1. **Using 'let':**
-    1. in technica terms, re-assigning a value to a variable (muted that variable).
-    2. The value of the variable needs to change at some point in the code.
-    3. with **let**, at one pointb at the prpgram, then later assign a new value to it.
-    4. when we nbeed to muted variable, thats the perfect usecase using 'let'
-    5. 'let' also count to declare 'empty variables'
+    1. 'let' is blocked scope (Details are in Section 7).
+    2. in technica terms, re-assigning a value to a variable (muted that variable).
+    3. The value of the variable needs to change at some point in the code.
+    4. with **let**, at one pointb at the prpgram, then later assign a new value to it.
+    5. when we nbeed to muted variable, thats the perfect usecase using 'let'
+    6. 'let' also count to declare 'empty variables'
         **example **
         let year;
         year = 1990;
@@ -15,4 +16,10 @@
         - **example:** const job1;
 ---
 1. **Using 'var' keyword:**
-    1. This one should be completely avoided. Its works only for legacty reasons
+    1. 'var' is function scope (Details are in Section 7).
+    2. This one should be completely avoided. Its works only for legacty reasons
+    3. Its works same as 'let', but cannot using 'var'
+    4. Javascript happily execute below code
+        - **Example:**
+        - lastName = 'Shah'
+        - log(lastName);

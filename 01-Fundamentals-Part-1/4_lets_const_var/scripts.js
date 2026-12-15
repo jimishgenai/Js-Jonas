@@ -10,9 +10,9 @@ year = 1990;
 console.log("Empty variable 'year' updated to: " + year);
 
 // Using 'const'
-const birthYear = 1977;
+// const birthYear = 1977;
 // birthYear = 1990;
-console.log("Const birth Year:" + birthYear);
+// console.log("Const birth Year:" + birthYear);
 
 /*
     Empty 'const' declaration is not legal
@@ -27,3 +27,5 @@ index.html:1 Uncaught (in promise) Error: A listener indicated an asynchronous r
 */
 
 // Using 'var'
+var job = 'programmer';
+job = 'teacher';
