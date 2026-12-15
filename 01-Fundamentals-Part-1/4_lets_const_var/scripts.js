@@ -29,3 +29,6 @@ index.html:1 Uncaught (in promise) Error: A listener indicated an asynchronous r
 // Using 'var'
 var job = 'programmer';
 job = 'teacher';
+
+lastName = 'Shah';
+console.log(lastName);

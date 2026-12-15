@@ -16,10 +16,11 @@
         - **example:** const job1;
 ---
 1. **Using 'var' keyword:**
-    1. 'var' is function scope (Details are in Section 7).
+    1. 'var' is function scope (Details are in Section 7), as its executing variable without declaring 'var' keyword
     2. This one should be completely avoided. Its works only for legacty reasons
     3. Its works same as 'let', but cannot using 'var'
-    4. Javascript happily execute below code
+    4. Javascript happily execute below code, without declaring 'var'
         - **Example:**
         - lastName = 'Shah'
         - log(lastName);
+    5. The best practice is to always declare variable using 'var' keyword.
