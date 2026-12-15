@@ -10,12 +10,12 @@
         let year;
         year = 1990;
 ---      
-1. **Using 'const' keyword:**
+2. **Using 'const' keyword:**
     1. its the keyword, to **declared variables, that are not suppose to change any ay point in the future**
     2. 'empty' const declaration is not legal
         - **example:** const job1;
 ---
-1. **Using 'var' keyword:**
+3. **Using 'var' keyword:**
     1. 'var' is function scope (Details are in Section 7), as its executing variable without declaring 'var' keyword
     2. This one should be completely avoided. Its works only for legacty reasons
     3. Its works same as 'let', but cannot using 'var'
