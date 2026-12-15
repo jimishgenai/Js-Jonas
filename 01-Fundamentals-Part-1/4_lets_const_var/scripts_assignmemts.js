@@ -7,3 +7,14 @@
 
    3. Try to change one of the changed variables now, and observe what happens.
  */
+
+let language = 'English';
+language = 'Himdi';
+const myCountry = 'Indian Language';
+// myCountry = 'All Language'
+let commonLanguage = true;
+commonLanguage = false;
+
+console.log(language);
+console.log(myCountry);
+console.log(commonLanguage);
