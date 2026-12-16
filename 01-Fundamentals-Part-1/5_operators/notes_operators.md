@@ -1,2 +1,7 @@
 # Notes: operators in Js
-1. **Using 'operators':**
+1. operator allows us to transform the values or combine multiple values & do all kinds of work with values.
+2. **Categories of Operators**
+    - mathematical Oprators
+    - Comparison Operators
+    - Logical Operators
+    - Assignment Operators & so on...
