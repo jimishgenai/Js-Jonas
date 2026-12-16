@@ -1,5 +1,6 @@
 // JavaScript operators Precedence of different operators
 // [https://atos.udemy.com/course/the-complete-javascript-course/learn/lecture/22648153#overview]
+// REF: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_precedence
 
 // Math Operators
 /*const presentYear = 2037;
@@ -39,4 +40,4 @@ const presentYear = 2037;
 const ageJonas = presentYear - 1977; // o/p: 60
 const ageSara = presentYear - 2018; //  o/p: 19
 
-console.log(presentYear - 1991 > presentYear - 2018);   // 46 > 19
+console.log(presentYear - 1991 > presentYear - 2018);   // 46 > 19=true

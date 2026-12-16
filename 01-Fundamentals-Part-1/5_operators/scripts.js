@@ -32,4 +32,4 @@ console.log(ageJonas < ageSara);    // less than...60 < 19 = false
 const fullAge = ageSara >= 18;
 console.log(fullAge);    // greater than equal to ...60 >= 19 = true
 console.log(presentYear - 1991, presentYear - 2018);    //46
-console.log(presentYear - 1991 > presentYear - 2018);   // 46 > 19
+console.log(presentYear - 1991 > presentYear - 2018);   // 46 > 19 = true
