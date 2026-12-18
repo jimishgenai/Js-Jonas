@@ -37,7 +37,20 @@ console.log(presentYear - 1991, presentYear - 2018);    //46
 */
 
 const presentYear = 2037;
-const ageJonas = presentYear - 1977; // o/p: 60
+const ageJonas = presentYear - 1991; // o/p: 46
 const ageSara = presentYear - 2018; //  o/p: 19
 
 console.log(presentYear - 1991 > presentYear - 2018);   // 46 > 19=true
+
+// expontiation operator left-to-right execution
+console.log(25 - 10 - 5); // 10
+
+// expontiation operator left-to-right execution
+let x, y;
+x = y = 25 - 10 - 5;
+console.log(x, y); // x = y = 10, x = 10
+
+// Grouping precedence
+// calculate the averagev age of 2 people
+let avgAge = (ageJonas + ageSara) / 2;
+console.log(ageJonas, ageSara, avgAge);    // o/p: 46+19 = 75/2 = 55.5;
