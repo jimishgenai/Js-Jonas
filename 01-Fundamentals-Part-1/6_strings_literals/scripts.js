@@ -24,3 +24,11 @@ console.log(`Using Literals...`);
 const jonasNew = `I'm ${firstName}, a ${year - birthYear}, years old ${job}`;
 console.log(jonasNew);
 
+console.log(`Using Literals with multilines Strings...`);
+console.log(`Using Literals with \n\
+multilines \n\
+Strings...`);
+
+console.log(`Using Literals with
+multilines
+Strings...`);
