@@ -34,3 +34,38 @@
 
     return false
  */
+const hasDriversLicense = true; //A
+const hasGoodVision = true; //B
+// const hasGoodVision = false; //B
+
+console.log(hasDriversLicense && hasGoodVision); // true
+// console.log(hasDriversLicense && hasGoodVision); // true && false = false
+console.log(hasDriversLicense || hasGoodVision); // true || false = true
+console.log(!hasDriversLicense); // !true = false
+
+const shouldDive = hasDriversLicense && hasGoodVision;
+
+// if (hasDriversLicense && hasGoodVision) {
+//     console.log(`Sara able to drive!`);
+// }
+// else {
+//     console.log(`Someone else should drive...`);
+// }
+
+// const isTired = false; // C
+const isTired = false; // C
+// true || true || false = true
+// true || true || true = true
+console.log(hasDriversLicense || hasGoodVision || isTired);
+
+// true && true && false = false
+// true && true && true = true
+console.log(hasDriversLicense && hasGoodVision && isTired);
+
+//true && true && !true = true && true && false = false
+if (hasDriversLicense && hasGoodVision && !isTired) {
+    console.log(`Sara able to drive!`);
+}
+else {
+    console.log(`Someone else should drive...`);
+}
