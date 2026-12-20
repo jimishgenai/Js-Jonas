@@ -4,7 +4,7 @@
 2. In js ony 5-falsy values.
 3. All ther 5-values will be converted to false, when we trying to convertb them to a boolean. Its not become false by default. 
 ---
-4. ## **5-falsy values
+4. ## **5-falsy values**
    - 0 [Zero value]
    - '' [Empty Strings] 
    - undefined
