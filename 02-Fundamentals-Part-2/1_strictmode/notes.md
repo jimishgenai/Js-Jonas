@@ -1,4 +1,4 @@
-# Notes: Functions
+# Notes: Strict Mode
 ## **Strict Mode** in javascript
 1. 'Strict mode' is a special mode that we can activate in JavaScript, to write a secure JS code.
 2. It should write in the beggining of the script as very 1st statement, to activate strict mode to the entire script.
