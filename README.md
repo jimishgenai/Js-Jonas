@@ -1,5 +1,7 @@
 # Js-Jonas
 ## https://atos.udemy.com/course/the-complete-javascript-course/learn/lecture/22628657?start=0#overview
+## ES 6 Compatible table
+- [ES 6 Compatible table](https://compat-table.github.io/compat-table/es6/)
 
 ## AGENDA: 20 Sections (60 hours)
 1. **Section 02: Fundamentals: Part 1**
