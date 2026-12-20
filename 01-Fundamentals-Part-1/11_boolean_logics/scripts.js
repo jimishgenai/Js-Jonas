@@ -2,17 +2,35 @@
 // AND, OR, NOT Operators**
 /**
  * Example:
- * A. Sara has a driver's licence.
- * B. Sarah has a good vision.
- * 
- * - above example, we can use A & B
- *      'AND' for combine above staement 
- * 
- * AND: Possible Combinations
+    age = 16;
+    
+    Boolan Variables:
+        👉 A: Age is >(greater than) or = 20; [age(16) >= 20 ....false]
+        👉 B: Age is <(less than) 30; [age(16) < 20 ....true]
  */
-const a = 'Sara has a drivers licence';
-const b = 'Sarah has a good vision';
+/**
+ * Lets Use operators!:
+ (A AND(&&) B)
+    👉 A(false)
+    👉 B(true)
 
-if (a AND B) {
+    return false
 
-}
+ (A OR(||) B)
+    👉 A(false)
+    👉 B(true)
+
+    return true
+
+ (!A(false) AND B)
+    👉 !A(true)
+    👉 B(true)
+
+    return true
+
+ (A(false) AND !B(true))
+    👉 A(false)
+    👉 !B(false)
+
+    return false
+ */
