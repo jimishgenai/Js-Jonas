@@ -33,3 +33,9 @@ console.log(`log with declaring variable called 'appleJuice': ${appleJuice}`);
 
 // we can also log the value into log without declaring variable
 console.log(`log without declaring variable: { fruitProcessor(5, 0) }`);
+
+// Convert a string into number using Number(), we we can use into function, & the function is executing via return the string into Number
+// Number() is an inbuilt Js function
+// Number('23');
+const myNum = Number('23');
+console.log(myNum);
