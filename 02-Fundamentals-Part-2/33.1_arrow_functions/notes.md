@@ -19,7 +19,7 @@ console.log(`Arrow Function Calling: ${age3}`);
     - No need to use return keyword
     - the returns happens implicitly
 ---
-4. ## Example-2: Arrow function (if More than 1 lin of code)
+5. ## Example-2: Arrow function (if More than 1 lin of code)
 ```Javascript
 // arrow function expressions when more than 1 line of code
 // Write arrow function
@@ -34,7 +34,7 @@ console.log(`Retirement Age: ${retirementYear(1991)}`);
 // O/p: Retirement Age: 19 
 ```
 ---
-5. ## Example-3: Arrow function (Using multiple parameters)
+6. ## Example-3: Arrow function (Using multiple parameters)
 ```Javascript
 const retirementYear2 = (birthYear, firstName) => {
     const age = 2037 - birthYear;
