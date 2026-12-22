@@ -7,7 +7,7 @@
 5. Not all functions needs to accept paramters like 'function fruitProcessor(apples, oranges)' example
 6. simple function we can only use when there is a block of code that we want to use again and again.
 
-7. Prefer function expressions for javascript best practices..
+7. Prefer function expressions for javascript best practices... coz its creates a nice straight forward structure...in js programming
     - const calcAge2 = function(birthYear){
     -    return 2037 - birthYear;
     - }
