@@ -8,8 +8,17 @@
 6. simple function we can only use when there is a block of code that we want to use again and again.
 
 7. Prefer function expressions for javascript best practices... coz its creates a nice straight forward structure...in js programming
-    - const calcAge2 = function(birthYear){
-    -    return 2037 - birthYear;
-    - }
-    - console.log(`Function Decoration callings 'calcAge2': ${calcAge1(1990)}`);
+    ## Example
+
+    ``` javascript
+    // Function Expression
+    const calcAge2 = function (birthYear) {
+        return 2037 - birthYear;
+    };
+
+    // Calling the function expression
+    console.log(`Function Expression result: ${calcAge2(1990)}`);
+
+    // Output:
+    // Function Expression result: 47
 ---
