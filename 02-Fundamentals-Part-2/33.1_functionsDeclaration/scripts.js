@@ -20,8 +20,9 @@ console.log('Method 1 [Function Declaration]: in JavaScript');
 
 console.log('Method 1: Using Parameter');
 function isCalcAge1(isBirthYear){
-    const isAge = 2037 - isBirthYear;
-    return isAge;
+    // const isAge = 2037 - isBirthYear;
+    // return isAge;
+    return 2037 - isBirthYear;
     // OR
     // return 2037 - isBirthYear;
 }
