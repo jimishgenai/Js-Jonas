@@ -19,7 +19,6 @@ const retirementYear = birthYear => {
     return retireMentAge;
 }
 console.log(`Retirement Age: ${retirementYear(1991)}`);
-;
 
 // Example 3: Write arrow function: (Using multiple parameters)
 const retirementYear2 = (birthYear, firstName) => {

@@ -14,11 +14,11 @@ function fruitProcessor(apples, oranges) {
 
 // need top specify the values of parametrize variables of the fruits name, when we calling function
 // passing 'number' values
-fruitProcessor(5, 0);
+fruitProcessor(5, 4);
 
 // result of calling function will be juice value that was just returned
 // and than we saved that value into 'appleJuice' variable & we logged that value into console 
-const appleJuice = fruitProcessor(`Apple Juice ${5},`, `Orange Juice ${0}`);
+const appleJuice = fruitProcessor(`Apple Juice ${5},`, `Orange Juice ${4}`);
 
 const appleOrangeJuice = fruitProcessor(2, 4)
 console.log(`${appleOrangeJuice}`);
