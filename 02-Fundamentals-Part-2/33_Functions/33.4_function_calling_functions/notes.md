@@ -44,8 +44,6 @@ const retirementYear2 = (birthYear, firstName) => {
 }
 console.log(`Retirement Age: ${retirementYear2(1991, 'Jonas')}`);
 console.log(`Retirement Age: ${retirementYear2(1980, 'Bob')}`);
-;
 
-// O/p: Retirement Info: Jonas retires in 19 years
-// Retirement Age: Bob retires in 8 years
+// O/p: Retirement Info: Jonas retires in 19 years, Retirement Age: Bob retires in 8 years
 ```
